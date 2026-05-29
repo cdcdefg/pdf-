@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>维鲁多魔盒PDF - 免费在线 PDF 工具</title>
+    <meta name="title" content="维鲁多魔盒PDF - 免费在线 PDF 工具" />
+    <meta
+      name="description"
+      content="维鲁多魔盒PDF - 合并、拆分、压缩、转换 PDF。100% 浏览器本地处理，文件永不离开您的设备。"
+    />
+
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="维鲁多魔盒PDF" />
+
+    <link rel="icon" type="image/png" href="/images/weiludu-logo.png" />
+    <link rel="apple-touch-icon" href="/images/weiludu-logo.png" />
+
+    <link href="src/css/styles.css" rel="stylesheet" />
+  </head>
+
+  <body class="antialiased bg-white text-gray-900">
+    {{> navbar-simple }}
+
+    <div id="app" class="mx-auto w-full max-w-7xl">
+      <section id="tools-header" class="simply-hero relative px-4 pb-2 pt-12 text-center">
+        <span class="simply-badge">
+          <span class="simply-badge-dot"></span>
+          100% 免费 · 隐私优先
+        </span>
+        <h1 class="mb-1.5 text-2xl font-bold leading-tight tracking-tight sm:text-3xl md:text-4xl">
+          您所需的全部 <span class="simply-hero-accent">PDF 工具</span>
+        </h1>
+        <p class="mx-auto max-w-xl text-xs leading-snug text-gray-500 sm:text-sm">
+          合并、拆分、压缩、转换——在浏览器本地完成，文件永不离开您的设备。
+        </p>
+      </section>
+
+      <div id="grid-view" class="px-4 pb-6">
+        <div class="simply-search-wrap">
+          <span class="search-icon-slot">
+            <i data-lucide="search" class="h-4 w-4"></i>
+          </span>
+          <input
+            type="text"
+            id="search-bar"
+            placeholder="搜索工具（如：合并、拆分、压缩…）"
+            data-i18n-placeholder="tools.searchPlaceholder"
+          />
+          <span class="search-actions-slot flex items-center gap-1.5">
+            <kbd id="shortcut"></kbd>
+            <button
+              id="open-shortcuts-btn"
+              class="rounded-md p-1 transition-colors"
+              title="键盘快捷键"
+              type="button"
+            >
+              <i data-lucide="settings" class="h-3.5 w-3.5"></i>
+            </button>
+          </span>
+        </div>
+
+        <p id="tool-count-hint" class="mb-3 text-center text-xs font-medium text-gray-400 md:text-sm">
+          加载中…
+        </p>
+
+        <div id="tool-grid" class="simply-tools-grid"></div>
+      </div>
+
+      <div
+        id="tool-interface"
+        class="mx-auto hidden w-full max-w-4xl rounded-3xl border border-gray-200 bg-white p-6 shadow-2xl md:p-8"
+      >
+        <button
+          id="back-to-grid"
+          class="mb-6 flex items-center gap-2 font-semibold text-gray-900 hover:text-gray-600"
+        >
+          <i data-lucide="arrow-left" class="cursor-pointer"></i>
+          <span class="cursor-pointer" data-i18n="tools.backToTools">返回工具列表</span>
+        </button>
+        <div id="tool-content"></div>
+      </div>
+
+      <div id="loader-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/50">
+        <div class="flex flex-col items-center gap-4 rounded-2xl border border-gray-200 bg-white p-8 shadow-xl">
+          <div class="solid-spinner"></div>
+          <p id="loader-text" class="text-lg font-medium text-gray-900" data-i18n="loader.processing">处理中…</p>
+        </div>
+      </div>
+
+      <div id="alert-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/50 p-4">
+        <div class="w-full max-w-sm rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-xl">
+          <h3 id="alert-title" class="mb-2 text-xl font-bold text-gray-900">提示</h3>
+          <p id="alert-message" class="mb-6 whitespace-pre-line text-gray-600"></p>
+          <button id="alert-ok" class="btn rounded-full bg-black px-6 py-2 font-semibold text-white hover:bg-gray-800">确定</button>
+        </div>
+      </div>
+
+      <div id="preview-modal" class="fixed inset-0 z-40 hidden flex items-center justify-center bg-black/50 p-4">
+        <div class="flex h-[90vh] w-full max-w-4xl flex-col rounded-2xl bg-white text-black shadow-xl">
+          <div class="flex items-center justify-between border-b p-4">
+            <h3 class="text-xl font-bold">文档预览</h3>
+            <div class="flex gap-3">
+              <button id="preview-download-btn" class="btn rounded-full bg-black px-5 py-2 text-sm font-semibold text-white">下载 PDF</button>
+              <button id="preview-close-btn" class="btn rounded-full border-2 border-gray-300 px-5 py-2 text-sm font-semibold">关闭</button>
+            </div>
+          </div>
+          <div id="preview-content" class="flex-grow overflow-y-auto p-8"></div>
+        </div>
+      </div>
+
+      {{> settings-modal }}
+      {{> warning-modal }}
+
+      <div id="signature-ghost" class="hidden"></div>
+
+      <button
+        id="scroll-to-top-btn"
+        class="invisible fixed bottom-8 right-6 z-40 translate-y-10 rounded-full bg-black p-3 text-white opacity-0 shadow-lg transition-all duration-300 hover:bg-gray-800"
+        aria-label="回到顶部"
+        type="button"
+      >
+        <i data-lucide="arrow-up" class="h-5 w-5"></i>
+      </button>
+    </div>
+
+    <section id="simply-features-section" class="simply-features simply-fullbleed relative w-full overflow-hidden bg-black py-8 text-white md:py-10">
+        <div class="simply-features-grid-bg absolute inset-0 opacity-5"></div>
+        <div class="relative z-10 mx-auto max-w-6xl px-4">
+          <div class="mb-5 text-center md:mb-6">
+            <h2 class="simply-features-title mb-1.5 text-xl font-bold tracking-tight text-white md:text-2xl">
+              为什么选择 维鲁多魔盒PDF？
+            </h2>
+            <p class="mx-auto text-xs text-gray-400 md:text-sm">专为速度、隐私与简洁而打造。</p>
+          </div>
+
+          <div class="grid gap-3 md:grid-cols-3 md:gap-4">
+            <div class="simply-feature-card group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm md:p-5">
+              <div class="simply-feature-icon mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white text-black">
+                <i data-lucide="zap" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mb-1 text-sm font-bold md:text-base">极速处理</h3>
+              <p class="text-xs leading-snug text-gray-400 md:text-sm">优化引擎，数秒内完成文件处理</p>
+            </div>
+            <div class="simply-feature-card group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm md:p-5">
+              <div class="simply-feature-icon mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white text-black">
+                <i data-lucide="shield" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mb-1 text-sm font-bold md:text-base">100% 安全</h3>
+              <p class="text-xs leading-snug text-gray-400 md:text-sm">文件在本地处理，从不上传至服务器</p>
+            </div>
+            <div class="simply-feature-card group rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm md:p-5">
+              <div class="simply-feature-icon mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white text-black">
+                <i data-lucide="globe" class="h-5 w-5"></i>
+              </div>
+              <h3 class="mb-1 text-sm font-bold md:text-base">随时随地</h3>
+              <p class="text-xs leading-snug text-gray-400 md:text-sm">任意设备、任意浏览器、随时可用</p>
+            </div>
+          </div>
+
+          <div class="mt-5 flex flex-wrap justify-center gap-2 md:mt-6 md:gap-3">
+            <span class="simply-trust-badge"><i data-lucide="check" class="h-3 w-3 text-green-400"></i>无需注册</span>
+            <span class="simply-trust-badge"><i data-lucide="check" class="h-3 w-3 text-green-400"></i>支持离线使用</span>
+            <span class="simply-trust-badge"><i data-lucide="check" class="h-3 w-3 text-green-400"></i>无文件大小限制</span>
+            <span class="simply-trust-badge"><i data-lucide="check" class="h-3 w-3 text-green-400"></i>永久免费</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="simply-testimonials-section" class="border-t border-gray-100 py-10 md:py-12">
+        <div class="flex flex-wrap items-center justify-center gap-6 px-4">
+          <div class="flex items-center gap-0.5" aria-hidden="true">
+            <i data-lucide="star" class="simply-star h-5 w-5 fill-black text-black"></i>
+            <i data-lucide="star" class="simply-star h-5 w-5 fill-black text-black"></i>
+            <i data-lucide="star" class="simply-star h-5 w-5 fill-black text-black"></i>
+            <i data-lucide="star" class="simply-star h-5 w-5 fill-black text-black"></i>
+            <i data-lucide="star" class="simply-star h-5 w-5 fill-black text-black"></i>
+          </div>
+          <p class="text-sm text-gray-500 md:text-base">
+            深受全球 <span class="font-semibold text-black">10,000+</span> 用户喜爱
+          </p>
+        </div>
+      </section>
+
+    <script type="module" src="src/js/utils/lucide-init.ts"></script>
+    <script type="module" src="src/js/main.ts"></script>
+    <script type="module" src="src/js/sw-register.ts"></script>
+  </body>
+</html>

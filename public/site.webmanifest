@@ -1,0 +1,26 @@
+{
+  "name": "维鲁多魔盒PDF",
+  "short_name": "维鲁多PDF",
+  "description": "免费在线 PDF 工具 - 浏览器本地处理，保护隐私",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/weiludu-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/images/weiludu-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["productivity", "utilities", "pdf"],
+  "screenshots": []
+}

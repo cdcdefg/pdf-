@@ -1,0 +1,5 @@
+# 维鲁多魔盒PDF
+User-agent: *
+Allow: /
+
+Sitemap: https://pdf.mvp56.com/sitemap.xml

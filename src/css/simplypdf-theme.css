@@ -1,0 +1,565 @@
+/**
+ * 维鲁多魔盒PDF — SimplyPDF 视觉复刻（仅样式）
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --sp-bg: #ffffff;
+  --sp-fg: #171717;
+  --sp-muted: #737373;
+  --sp-border: #e5e5e5;
+}
+
+/* 工具页内未翻译的英文 SEO/说明块 */
+html[data-zh-site] script[type='application/ld+json']:not([data-pdf-app-organization]),
+html[data-zh-site] .simply-hide-en-seo {
+  display: none !important;
+}
+
+html.i18n-loading body {
+  visibility: hidden;
+}
+
+html.i18n-ready body {
+  visibility: visible;
+}
+
+body,
+body.bg-gray-900 {
+  background-color: var(--sp-bg) !important;
+  color: var(--sp-fg) !important;
+  font-family:
+    'Inter',
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    sans-serif !important;
+}
+
+/* 滚动条样式见 styles.css 末尾（Simply 主题，覆盖默认深色滚动条） */
+
+/* ── 顶栏 ── */
+nav[data-simple-nav='true'] {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f5f5f5 !important;
+}
+
+/* ── Hero（紧凑） ── */
+#tools-header.simply-hero {
+  padding-top: 3.25rem !important;
+  padding-bottom: 0.25rem !important;
+  margin-bottom: 0 !important;
+}
+
+#tools-header.simply-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.simply-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 9999px;
+  background: #f5f5f5;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--sp-muted);
+  margin-bottom: 0.35rem;
+}
+
+.simply-badge-dot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 9999px;
+  background: #22c55e;
+  animation: sp-pulse 2s ease-in-out infinite;
+}
+
+@keyframes sp-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.simply-hero-accent {
+  background: linear-gradient(90deg, #000 0%, #666 50%, #000 100%);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ── 搜索框（图标与快捷键在输入框内） ── */
+.simply-search-wrap {
+  position: relative;
+  display: block;
+  max-width: 28rem;
+  margin: 0.75rem auto 0.5rem;
+}
+
+.simply-search-wrap .search-icon-slot {
+  position: absolute;
+  left: 0.875rem;
+  top: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  color: #a3a3a3;
+  transform: translateY(-50%);
+}
+
+.simply-search-wrap .search-actions-slot {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transform: translateY(-50%);
+}
+
+.simply-search-wrap #shortcut {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.375rem;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  padding: 0.125rem 0.375rem;
+  font-size: 0.625rem;
+  font-weight: 500;
+  color: #737373;
+  line-height: 1.2;
+}
+
+.simply-search-wrap #open-shortcuts-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  color: #a3a3a3;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.simply-search-wrap #open-shortcuts-btn:hover {
+  color: #525252;
+  background: #f5f5f5;
+}
+
+#search-bar {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.625rem 5.75rem 0.625rem 2.5rem !important;
+  background: #fafafa !important;
+  color: var(--sp-fg) !important;
+  border: 1px solid #f0f0f0 !important;
+  border-radius: 9999px !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.25 !important;
+  box-shadow: none !important;
+}
+
+#search-bar:focus {
+  outline: none !important;
+  border-color: #d4d4d4 !important;
+  background: #fff !important;
+}
+
+#tool-count-hint {
+  color: #a3a3a3 !important;
+  margin-bottom: 0.75rem !important;
+}
+
+/* ── 工具网格（按分类展示） ── */
+#tool-grid.simply-tools-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+}
+
+.category-group {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 1.25rem !important;
+}
+
+.category-group:last-child {
+  margin-bottom: 0 !important;
+}
+
+.category-header {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0 0 0.625rem !important;
+  padding: 0.25rem 0 !important;
+  border: none !important;
+  background: none !important;
+  cursor: pointer;
+  font-size: 0.9375rem !important;
+  font-weight: 700 !important;
+  color: #171717 !important;
+  text-align: left;
+}
+
+.category-group:first-child .category-header {
+  margin-top: 0 !important;
+}
+
+.category-header:hover {
+  color: #404040 !important;
+}
+
+.category-header .category-chevron {
+  color: #a3a3a3 !important;
+}
+
+.category-header:hover .category-chevron {
+  color: #525252 !important;
+}
+
+.category-tools {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0.5rem !important;
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+@media (min-width: 640px) {
+  .category-tools {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    gap: 0.625rem !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .category-tools {
+    grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+    gap: 0.75rem !important;
+  }
+}
+
+#search-results {
+  display: grid !important;
+  width: 100% !important;
+  margin-bottom: 0.75rem !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0.5rem !important;
+}
+
+@media (min-width: 640px) {
+  #search-results {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (min-width: 768px) {
+  #search-results {
+    grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+  }
+}
+
+/* 工具卡片 — 与 SimplyPDF 一致的小方块 */
+#tool-grid .tool-card,
+#search-results .tool-card,
+a.tool-card,
+div.tool-card {
+  min-height: 5.25rem !important;
+  padding: 0.5rem 0.35rem !important;
+  background: #fff !important;
+  border: 1px solid #f5f5f5 !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease !important;
+}
+
+@media (min-width: 640px) {
+  #tool-grid .tool-card,
+  #search-results .tool-card {
+    min-height: 5.75rem !important;
+    padding: 0.625rem 0.4rem !important;
+  }
+}
+
+#tool-grid .tool-card:hover,
+#search-results .tool-card:hover,
+a.tool-card:hover {
+  transform: translateY(-3px) !important;
+  border-color: #e5e5e5 !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08) !important;
+}
+
+.tool-card i[data-lucide],
+.tool-card i.ph {
+  width: 2.25rem !important;
+  height: 2.25rem !important;
+  min-width: 2.25rem !important;
+  margin-bottom: 0.35rem !important;
+  padding: 0 !important;
+  border-radius: 0.75rem !important;
+  background: #f5f5f5 !important;
+  color: #000 !important;
+  font-size: 1rem !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-card:hover i[data-lucide],
+.tool-card:hover i.ph {
+  background: #000 !important;
+  color: #fff !important;
+  transform: scale(1.05);
+}
+
+.tool-card h3 {
+  color: #262626 !important;
+  font-size: 0.625rem !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  padding: 0 0.15rem !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .tool-card h3 {
+    font-size: 0.6875rem !important;
+  }
+}
+
+.tool-card p {
+  display: none !important;
+}
+
+/* ── 全宽黑色特性区（移出 #app 后仍保底） ── */
+.simply-fullbleed {
+  width: 100%;
+  max-width: 100%;
+}
+
+#simply-features-section {
+  background-color: #000 !important;
+}
+
+#simply-features-section h2,
+#simply-features-section .simply-features-title {
+  color: #ffffff !important;
+}
+
+#simply-features-section h3 {
+  color: #ffffff !important;
+}
+
+#simply-features-section .text-gray-400 {
+  color: #a3a3a3 !important;
+}
+
+.simply-features-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.simply-feature-card {
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+}
+
+.simply-feature-card:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.simply-feature-icon {
+  transition: transform 0.3s;
+}
+
+.simply-feature-card:hover .simply-feature-icon {
+  transform: scale(1.05);
+}
+
+.simply-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.6875rem;
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .simply-trust-badge {
+    font-size: 0.75rem;
+  }
+}
+
+.simply-star svg {
+  fill: #000;
+}
+
+/* 隐藏 footer */
+footer[data-simple-footer='true'] {
+  display: none !important;
+}
+
+/* ── 工具页 ── */
+#uploader {
+  background: #fff !important;
+  padding-top: 4.5rem !important;
+}
+
+#tool-uploader,
+#tool-interface {
+  background: #fff !important;
+  color: var(--sp-fg) !important;
+  border: 1px solid #e5e5e5 !important;
+  border-radius: 1.5rem !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06) !important;
+}
+
+#drop-zone {
+  background: linear-gradient(to bottom, #fafafa, #fff) !important;
+  border: 2px dashed #e5e5e5 !important;
+  border-radius: 1rem !important;
+}
+
+.btn.bg-indigo-600,
+button.bg-indigo-600,
+#process-btn,
+#alert-ok {
+  background: #000 !important;
+  color: #fff !important;
+  border-radius: 9999px !important;
+}
+
+.btn.bg-indigo-600:hover,
+button.bg-indigo-600:hover {
+  background: #262626 !important;
+}
+
+/* 上传区「添加更多 / 清空所有」：深色按钮上保持白字 */
+#file-controls #add-more-btn,
+#file-controls #clear-files-btn {
+  color: #fff !important;
+}
+
+#file-controls #add-more-btn span,
+#file-controls #clear-files-btn span,
+#file-controls #add-more-btn svg,
+#file-controls #clear-files-btn svg,
+#file-controls #add-more-btn i,
+#file-controls #clear-files-btn i {
+  color: #fff !important;
+}
+
+#file-controls #clear-files-btn {
+  background: #404040 !important;
+}
+
+#file-controls #clear-files-btn:hover {
+  background: #525252 !important;
+}
+
+/* 工具页底部区块标题（白底上改为黑色） */
+h2[data-i18n='relatedTools.title'],
+h2[data-i18n='faq.sectionTitle'],
+h2[data-i18n='howItWorks.title'] {
+  color: #000 !important;
+}
+
+/* 工具页「使用方法」步骤标题与说明 */
+section:has(> h2[data-i18n='howItWorks.title']) .flex-1 h3 {
+  color: #000 !important;
+}
+
+section:has(> h2[data-i18n='howItWorks.title']) .flex-1 p {
+  color: #525252 !important;
+}
+
+/* 相关 PDF 工具：卡片数量不足整行时整体居中 */
+section:has(> h2[data-i18n='relatedTools.title']) > .grid {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+section:has(> h2[data-i18n='relatedTools.title']) > .grid > a {
+  box-sizing: border-box;
+  width: calc((100% - 1rem) / 2);
+  max-width: 10.75rem;
+}
+
+@media (min-width: 768px) {
+  section:has(> h2[data-i18n='relatedTools.title']) > .grid > a {
+    width: calc((100% - 2rem) / 3);
+    max-width: 11.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  section:has(> h2[data-i18n='relatedTools.title']) > .grid > a {
+    width: 10.75rem;
+    max-width: 10.75rem;
+  }
+}
+
+#uploader .bg-gray-800,
+#uploader .bg-gray-900,
+#tool-uploader.bg-gray-800 {
+  background: #fff !important;
+}
+
+#uploader .text-white,
+#tool-uploader .text-white,
+#tool-interface .text-white,
+#preview-modal .text-white,
+#grid-view .tool-card .text-white {
+  color: var(--sp-fg) !important;
+}
+
+.text-indigo-400,
+.text-indigo-300 {
+  color: var(--sp-fg) !important;
+}
+
+.border-gray-700,
+.border-gray-600 {
+  border-color: var(--sp-border) !important;
+}
+
+#scroll-to-top-btn {
+  background: #000 !important;
+}

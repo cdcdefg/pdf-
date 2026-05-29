@@ -1,0 +1,1520 @@
+{
+  "titles": [
+    "'Cannot Delete'",
+    "'Conversion Complete'",
+    "'Conversion Error'",
+    "'Copied'",
+    "'Decryption Failed'",
+    "'Download'",
+    "'Duplicate Page Numbers'",
+    "'Encryption Failed'",
+    "'Error'",
+    "'Export Error'",
+    "'Export failed'",
+    "'Extraction Complete'",
+    "'Extraction Error'",
+    "'Extraction Partial'",
+    "'Incorrect Page Count'",
+    "'Incorrect Password'",
+    "'Info'",
+    "'Initialization Error'",
+    "'Input Required'",
+    "'Invalid Certificate'",
+    "'Invalid File'",
+    "'Invalid Files'",
+    "'Invalid Input'",
+    "'Invalid Name'",
+    "'Invalid Order'",
+    "'Invalid Page Numbers'",
+    "'Invalid Page Order'",
+    "'Invalid Pages'",
+    "'Invalid Range'",
+    "'Linearization Failed'",
+    "'Loaded'",
+    "'Missing Files'",
+    "'No Area Selected'",
+    "'No Attachments'",
+    "'No Changes'",
+    "'No Crop Area'",
+    "'No File'",
+    "'No Files'",
+    "'No Images Found'",
+    "'No PDF Files'",
+    "'No Pages'",
+    "'No Tables Found'",
+    "'No Text'",
+    "'Not Enough Files'",
+    "'Operation Failed'",
+    "'Owner Password Required'",
+    "'Partial Success'",
+    "'Password Error'",
+    "'Password Required'",
+    "'Preview Error'",
+    "'Processing Complete'",
+    "'Processing Failed'",
+    "'Rasterization Complete'",
+    "'Rasterization Partial'",
+    "'Ready'",
+    "'Render Error'",
+    "'Repair Failed'",
+    "'Saved'",
+    "'Success!'",
+    "'Success'",
+    "'Timestamp Failed'",
+    "'Viewer not ready'"
+  ],
+  "messages": [
+    "'Add at least one node to run the workflow.'",
+    "'All files repaired successfully!'",
+    "'An error occurred during cropping.'",
+    "'An error occurred while combining pages.'",
+    "'An error occurred while creating the N-Up PDF.'",
+    "'An error occurred while creating the booklet.'",
+    "'An error occurred while dividing the PDF.'",
+    "'An error occurred while standardizing pages.'",
+    "'An error occurred while trying to remove metadata.'",
+    "'An owner password is required when setting permissions'",
+    "'An unexpected error occurred during the repair process.'",
+    "'An unexpected error occurred in the merge worker.'",
+    "'Annotations removed successfully!'",
+    "'At least two valid PDFs are required.'",
+    "'Attachments updated successfully!'",
+    "'Background color changed successfully!'",
+    "'Cannot access viewer controls. Please use the Download button in the PDF viewer toolbar above.'",
+    "'Cannot delete all pages.'",
+    "'Color adjustments applied successfully!'",
+    "'Colors inverted successfully!'",
+    "'Could not add page numbers.'",
+    "'Could not apply rotations.'",
+    "'Could not change text color.'",
+    "'Could not change the background color.'",
+    "'Could not create ZIP archive.'",
+    "'Could not detect blank pages.'",
+    "'Could not display the page.'",
+    "'Could not export comparison PDF.'",
+    "'Could not export the signed PDF. Please try again.'",
+    "'Could not fully analyze the PDF. It may be corrupted or have an unusual structure.'",
+    "'Could not invert PDF colors.'",
+    "'Could not load PDF. It may be corrupt or password-protected.'",
+    "'Could not load PDF. The file may be invalid, corrupted, or password-protected.'",
+    "'Could not load the PDF engine. Please refresh the page and try again.'",
+    "'Could not remove annotations.'",
+    "'Could not remove blank pages.'",
+    "'Could not reverse the PDF pages. Please check that your files are valid PDFs.'",
+    "'Could not update metadata. Please check that date formats are correct.'",
+    "'Crop complete! Your download has started.'",
+    "'Failed to add child layer'",
+    "'Failed to add layer: '",
+    "'Failed to apply Bates numbers.'",
+    "'Failed to apply color adjustments. The file might be corrupted.'",
+    "'Failed to apply redactions.'",
+    "'Failed to apply scanner effect. The file might be corrupted.'",
+    "'Failed to convert BMP to PDF. One of the files may be invalid.'",
+    "'Failed to convert HEIC to PDF. One of the files may be invalid.'",
+    "'Failed to convert PDF to greyscale. The file might be corrupted.'",
+    "'Failed to convert PDF. It may be image-based or corrupted.'",
+    "'Failed to convert TIFF to PDF. One of the files may be invalid.'",
+    "'Failed to copy metadata to clipboard.'",
+    "'Failed to delete layer'",
+    "'Failed to delete pages.'",
+    "'Failed to download the edited PDF.'",
+    "'Failed to edit attachments.'",
+    "'Failed to extract pages.'",
+    "'Failed to generate PDF.'",
+    "'Failed to load PDF file.'",
+    "'Failed to load PDF for cropping.'",
+    "'Failed to load PDF for preview.'",
+    "'Failed to load PDF form viewer.'",
+    "'Failed to load PDF: '",
+    "'Failed to load attachments from PDF.'",
+    "'Failed to load images: '",
+    "'Failed to load one or more PDF files'",
+    "'Failed to load one or more PDF files.'",
+    "'Failed to load template.'",
+    "'Failed to load the PDF Editor.'",
+    "'Failed to load the image processor. Please ensure your browser supports SharedArrayBuffer (requires HTTPS or localhost).'",
+    "'Failed to merge PDFs. Please check that all files are valid and not password-protected.'",
+    "'Failed to parse the certificate file.'",
+    "'Failed to render page previews'",
+    "'Failed to render page previews.'",
+    "'Failed to render page thumbnails'",
+    "'Failed to render page.'",
+    "'Failed to save PDF: '",
+    "'Failed to save changes.'",
+    "'Failed to save the new PDF. Check console for details.'",
+    "'Failed to toggle layer visibility'",
+    "'Failed to validate signatures. The file may be corrupted.'",
+    "'Header & Footer added successfully!'",
+    "'Layer not found'",
+    "'Metadata copied to clipboard as JSON.'",
+    "'Metadata removed successfully!'",
+    "'Metadata updated successfully!'",
+    "'N-Up PDF created successfully!'",
+    "'No PDF document loaded.'",
+    "'No PDF file loaded.'",
+    "'No PDFs could be processed.'",
+    "'No attachments selected for removal.'",
+    "'No blank pages detected in this PDF.'",
+    "'No embedded images were found in the selected PDF(s).'",
+    "'No files or pages selected to merge.'",
+    "'No items were selected for removal or none were found in the PDF.'",
+    "'No pages selected for removal.'",
+    "'No tables were detected in this PDF.'",
+    "'No valid page numbers found.'",
+    "'No valid pages to save.'",
+    "'PDF converted to CSV successfully!'",
+    "'PDF converted to SVG successfully!'",
+    "'PDF converted to greyscale successfully!'",
+    "'PDF created successfully!'",
+    "'PDF decrypted successfully! Your download has started.'",
+    "'PDF has been sanitized and downloaded.'",
+    "'PDF organized successfully!'",
+    "'PDF restrictions removed successfully! The file is now fully editable and printable.'",
+    "'PDF split successfully!'",
+    "'PDF with layer changes saved!'",
+    "'PDFs have been mixed successfully!'",
+    "'PDFs merged successfully!'",
+    "'Page numbers added successfully!'",
+    "'Page sizes standardized successfully!'",
+    "'Pages combined successfully!'",
+    "'Pages have been divided successfully!'",
+    "'Pages have been reordered.'",
+    "'Pages have been reversed successfully!'",
+    "'Please draw a rectangle on at least one page to select the crop area.'",
+    "'Please ensure all page numbers in the order are unique.'",
+    "'Please enter a layer name'",
+    "'Please enter a page order.'",
+    "'Please enter a user password.'",
+    "'Please enter a valid number of pages (1 or more).'",
+    "'Please enter a valid page range (e.g., 1-5, 8, 11-13).'",
+    "'Please enter page numbers to extract.'",
+    "'Please enter some Markdown text.'",
+    "'Please enter some text to convert.'",
+    "'Please enter the PDF password.'",
+    "'Please load a PDF first.'",
+    "'Please select PDF files to create a ZIP archive.'",
+    "'Please select a .pem, .crt, .cer, or .der certificate file.'",
+    "'Please select a PDF file.'",
+    "'Please select a valid PDF file.'",
+    "'Please select an area on at least one page to crop.'",
+    "'Please select an area to crop first.'",
+    "'Please select an area to crop.'",
+    "'Please select at least one BMP file.'",
+    "'Please select at least one CSV file.'",
+    "'Please select at least one Excel file.'",
+    "'Please select at least one HEIC file.'",
+    "'Please select at least one JPG file.'",
+    "'Please select at least one JPG or JPEG2000 image.'",
+    "'Please select at least one ODT file.'",
+    "'Please select at least one PDF file.'",
+    "'Please select at least one PowerPoint file.'",
+    "'Please select at least one RTF file.'",
+    "'Please select at least one SVG file.'",
+    "'Please select at least one TIFF file.'",
+    "'Please select at least one Word document.'",
+    "'Please select at least one file to attach.'",
+    "'Please select at least one image file.'",
+    "'Please select at least one text file.'",
+    "'Please select one or more PDF files.'",
+    "'Please select pages to delete.'",
+    "'Please specify a page range for page-level attachments.'",
+    "'Please upload PDF files.'",
+    "'Please upload a .docx file first.'",
+    "'Please upload a PDF file first.'",
+    "'Please upload a PDF file.'",
+    "'Please upload a PDF first.'",
+    "'Please upload a valid PDF file.'",
+    "'Please upload at least one PDF file.'",
+    "'Please upload at least two PDF files to alternate and mix.'",
+    "'Please upload both a base PDF and an overlay/underlay PDF.'",
+    "'Please upload valid PDF files.'",
+    "'Please use the Download button in the PDF viewer toolbar above.'",
+    "'Please wait for the PDF viewer to load.'",
+    "'Please wait for the form to finish loading.'",
+    "'Rotations applied successfully!'",
+    "'Scanner effect applied successfully!'",
+    "'Signed PDF downloaded successfully!'",
+    "'Signed PDF saved successfully!'",
+    "'Some files were skipped because they are not supported images.'",
+    "'Some files were skipped. Only BMP files are allowed.'",
+    "'Some files were skipped. Only HEIC/HEIF files are allowed.'",
+    "'Some files were skipped. Only JPG, JPEG, JP2, and JPX files are allowed.'",
+    "'Some files were skipped. Only PDF files are allowed.'",
+    "'Some files were skipped. Only PNG images are allowed.'",
+    "'Some files were skipped. Only SVG graphics are allowed.'",
+    "'Some files were skipped. Only TIFF files are allowed.'",
+    "'Some files were skipped. Only WebP images are allowed.'",
+    "'Some files were skipped. Only supported image formats are allowed.'",
+    "'Some files were skipped. Only text files are allowed.'",
+    "'Some pages could not be processed. Please try again.'",
+    "'Text color changed successfully!'",
+    "'Text converted to PDF successfully!'",
+    "'Text extracted successfully!'",
+    "'The PDF file(s) do not contain any attachments to extract.'",
+    "'The PDF viewer is still initializing.'",
+    "'The current password you entered is incorrect. Please try again.'",
+    "'The password you entered is incorrect. Please try again.'",
+    "'The specified page order is incomplete or contains invalid page numbers. Please ensure you provide a new position for every original page.'",
+    "'This PDF is password-protected. Please enter the current password to proceed.'",
+    "'Unable to decrypt the PDF with the provided password.'",
+    "'Unable to repair any of the uploaded PDF files.'",
+    "'Watermark added successfully!'",
+    "'Worker error occurred. Check console for details.'",
+    "'You cannot delete the last page of the document.'",
+    "'Your PDF has been cropped and the download has started.'",
+    "'Your PDF has been posterized.'",
+    "'Your workflow needs at least one input node and one output node to run.'",
+    "'ZIP archive created successfully!'"
+  ],
+  "loaders": [
+    "'Adding header & footer...'",
+    "'Adding page numbers...'",
+    "'Adding watermark...'",
+    "'Alternating and mixing pages...'",
+    "'Analyzing full PDF metadata...'",
+    "'Analyzing signatures...'",
+    "'Applying Bates numbers...'",
+    "'Applying color adjustments...'",
+    "'Applying crop...'",
+    "'Applying redactions...'",
+    "'Applying rotations...'",
+    "'Applying scanner effect...'",
+    "'Applying timestamp...'",
+    "'Attaching files to PDF...'",
+    "'Building new PDF...'",
+    "'Building page pairing model...'",
+    "'Changing background color...'",
+    "'Changing text color...'",
+    "'Combining pages...'",
+    "'Converting BMP to PDF...'",
+    "'Converting HEIC to PDF...'",
+    "'Converting TIFF to PDF...'",
+    "'Converting emails...'",
+    "'Converting files...'",
+    "'Converting images to PDF...'",
+    "'Converting multiple PDFs to PDF/A...'",
+    "'Converting multiple RTF files to PDF...'",
+    "'Converting multiple files...'",
+    "'Converting to Markdown...'",
+    "'Converting to SVG...'",
+    "'Converting to greyscale...'",
+    "'Converting...'",
+    "'Creating Booklet...'",
+    "'Creating Excel file...'",
+    "'Creating N-Up PDF...'",
+    "'Creating PDF from JPGs...'",
+    "'Creating PDF from SVG files...'",
+    "'Creating PDF...'",
+    "'Creating ZIP archive...'",
+    "'Creating ZIP file...'",
+    "'Creating separate PDFs for each range...'",
+    "'Deleting pages...'",
+    "'Detecting blank pages...'",
+    "'Embedding files into PDF...'",
+    "'Extracting pages...'",
+    "'Extracting tables...'",
+    "'Extracting text from multiple files...'",
+    "'Extracting text...'",
+    "'Extracting...'",
+    "'Flattening and saving PDF...'",
+    "'Generating High-Quality PDF...'",
+    "'Generating PDF...'",
+    "'Generating ZIP file...'",
+    "'Initializing Ghostscript...'",
+    "'Initializing PDF engine...'",
+    "'Initializing PyMuPDF...'",
+    "'Initializing repair engine...'",
+    "'Inverting PDF colors...'",
+    "'Loading Engine...'",
+    "'Loading PDF Editor...'",
+    "'Loading PDF converter...'",
+    "'Loading PDF documents...'",
+    "'Loading PDF engine...'",
+    "'Loading PDF files...'",
+    "'Loading PDF form...'",
+    "'Loading PDF processor...'",
+    "'Loading PDF viewer...'",
+    "'Loading PDF...'",
+    "'Loading PDFs...'",
+    "'Loading attachments...'",
+    "'Loading engine...'",
+    "'Loading preview...'",
+    "'Merging PDFs...'",
+    "'Posterizing PDF...'",
+    "'Pre-flattening PDF...'",
+    "'Preparing PDF export...'",
+    "'Preparing conversion...'",
+    "'Preparing preview...'",
+    "'Processing attachments...'",
+    "'Processing images...'",
+    "'Processing...'",
+    "'Rasterizing...'",
+    "'Reading files...'",
+    "'Reading layer configuration...'",
+    "'Removing annotations...'",
+    "'Rendering page previews...'",
+    "'Reversing page order...'",
+    "'Running Photon compression...'",
+    "'Saving PDF with layer changes...'",
+    "'Splitting PDF pages...'",
+    "'Splitting PDF...'",
+    "'Updating metadata...'"
+  ],
+  "templates": [
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\canvasEditor.ts",
+      "kind": "loader",
+      "lit": "`Loading page ${num}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-attachments-page.ts",
+      "kind": "alert-message",
+      "lit": "`${pageState.attachments.length} file(s) attached successfully.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-attachments-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to attach files: ${error instanceof Error ? error.message : 'Unknown error'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-attachments-page.ts",
+      "kind": "loader",
+      "lit": "`Reading ${file.name} (${i + 1}/${pageState.attachments.length})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-blank-page-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please enter a number between 0 and ${totalPages}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-blank-page-page.ts",
+      "kind": "alert-message",
+      "lit": "`Added ${insertCount} blank page${insertCount > 1 ? 's' : ''} successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-blank-page-page.ts",
+      "kind": "alert-message",
+      "lit": "`Could not add blank page${insertCount > 1 ? 's' : ''}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-blank-page-page.ts",
+      "kind": "loader",
+      "lit": "`Adding ${insertCount} blank page${insertCount > 1 ? 's' : ''}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\add-watermark-page.ts",
+      "kind": "loader",
+      "lit": "`Flattening page ${i} of ${totalPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\adjust-colors-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${i} of ${doc.numPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\bates-numbering-page.ts",
+      "kind": "alert-message",
+      "lit": "`Bates numbers applied successfully! (${batesStart} through ${batesCounter - 1})`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cbz-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\change-permissions-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${errorMessage || 'The PDF might be corrupted or password protected.'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\combine-single-page-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${i + 1} of ${sourcePages.length}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-pdfs-page.ts",
+      "kind": "loader",
+      "lit": "`Indexing PDF 1 page ${pageNumber} of ${totalPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-pdfs-page.ts",
+      "kind": "loader",
+      "lit": "`Indexing PDF 2 page ${pageNumber} of ${totalPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-pdfs-page.ts",
+      "kind": "loader",
+      "lit": "`Loading comparison ${pageState.currentPage} of ${pageState.pagePairs.length}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-pdfs-page.ts",
+      "kind": "loader",
+      "lit": "`Loading ${result.file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-render.ts",
+      "kind": "loader",
+      "lit": "`Running OCR on page ${pageNum}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\compare-render.ts",
+      "kind": "loader",
+      "lit": "`OCR: ${status}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\crop-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Rendering Page ${num}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\crop-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${pageNum} of ${totalPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cropper.ts",
+      "kind": "loader",
+      "lit": "`Rendering Page ${num}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\cropper.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${pageNum} of ${totalPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\csv-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\csv-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} CSV file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\csv-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\csv-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\decrypt-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${errorMessage || 'The password you entered is wrong or the file is corrupted.'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\delete-pages-page.ts",
+      "kind": "alert-message",
+      "lit": "`Deleted ${deleteState.pagesToDelete.size} page(s) successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\deskew-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Deskewed ${selectedFiles.length} file(s). ${selectedFiles.length > 1 ? 'Downloads started for all files.' : ''}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\deskew-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to deskew PDF: ${error instanceof Error ? error.message : 'Unknown error'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\deskew-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Deskewing ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\divide-pages-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${pageNum} of ${pages.length}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\duplicate-organize.ts",
+      "kind": "loader",
+      "lit": "`Rendering page previews: ${current}/${total}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file (.eml or .msg).`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Parsing ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\email-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\encrypt-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${error instanceof Error ? error.message : 'The PDF might be corrupted.'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\epub-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\excel-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\excel-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} Excel file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\excel-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\excel-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-attachments-page.ts",
+      "kind": "alert-message",
+      "lit": "`${attachments.length} attachment(s) extracted successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-images-page.ts",
+      "kind": "alert-message",
+      "lit": "`Found ${extractedImages.length} image(s) in ${state.files.length} PDF(s).`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-images-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during extraction. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-images-page.ts",
+      "kind": "loader",
+      "lit": "`Extracting images from ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-pages-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted ${pagesToExtract.length} page(s) successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-tables-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted 1 table successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-tables-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted ${allTables.length} tables successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-tables-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to extract tables. ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\extract-tables-page.ts",
+      "kind": "loader",
+      "lit": "`Scanning page ${i + 1} of ${pageCount}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\fb2-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\flatten-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Processed ${processedCount} PDFs.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\font-to-outline-page.ts",
+      "kind": "alert-message",
+      "lit": "`Processed ${processedCount} PDFs.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\invert-colors-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${i} of ${pdfjsDoc.numPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\linearize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${error instanceof Error ? error.message : 'Unknown error'}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\merge-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Rendering page previews...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\mobi-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\n-up-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Processing sheet ${Math.floor(i / n) + 1}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odg-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odp-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\ods-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odt-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odt-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ODT file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odt-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\odt-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\organize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please enter positive numbers.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\organize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`The number of pages specified (${newOrder.length}) does not match the current number of pages in the document (${currentGridCount}). Please provide a complete ordering for all pages.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\overlay-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`PDF ${modeLabel} applied successfully.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\overlay-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${error instanceof Error ? error.message : 'Unknown error'}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pages-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-booklet-page.ts",
+      "kind": "alert-message",
+      "lit": "`Booklet created with ${numSheets} sheets!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-layers-page.ts",
+      "kind": "loader",
+      "lit": "`Loading layers from ${currentFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-csv-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to convert PDF to CSV. ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-csv-page.ts",
+      "kind": "loader",
+      "lit": "`Scanning page ${i + 1} of ${pageCount}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-docx-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to DOCX.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-docx-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} PDF(s) to DOCX.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-docx-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-docx-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-docx-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-excel-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted ${allTables.length} table(s) to Excel!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-excel-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to convert PDF to Excel. ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-excel-page.ts",
+      "kind": "loader",
+      "lit": "`Scanning page ${i + 1} of ${pageCount}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-markdown-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to Markdown.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-markdown-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} PDF(s) to Markdown.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-markdown-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-markdown-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-markdown-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-pdfa-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to ${level}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-pdfa-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} PDF(s) to ${level}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-pdfa-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-pdfa-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "alert-message",
+      "lit": "`Converted ${pageCount} pages to SVG!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "alert-message",
+      "lit": "`Converted ${files.length} files (${totalPages} pages) to SVG!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to convert PDF to SVG. ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "loader",
+      "lit": "`Converting page ${i + 1} of ${pageCount}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "loader",
+      "lit": "`Processing file ${f + 1} of ${files.length}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-svg-page.ts",
+      "kind": "loader",
+      "lit": "`File ${f + 1}/${files.length}: Page ${i + 1}/${pageCount}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-text-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted text from ${files.length} PDF files!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-text-page.ts",
+      "kind": "loader",
+      "lit": "`Extracting text from ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-text-page.ts",
+      "kind": "loader",
+      "lit": "`Extracting text from file ${i + 1}/${files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-to-zip-page.ts",
+      "kind": "loader",
+      "lit": "`Adding ${file.name} (${i + 1}/${pageState.files.length})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-workflow-page.ts",
+      "kind": "alert-message",
+      "lit": "`Template \"${name}\" saved.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-workflow-page.ts",
+      "kind": "alert-message",
+      "lit": "`Template \"${name}\" loaded.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-workflow-page.ts",
+      "kind": "alert-message",
+      "lit": "`Wrong password or failed to decrypt \"${file.name}\".`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pdf-workflow-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to load files: ${(err as Error).message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\posterize-page.ts",
+      "kind": "loader",
+      "lit": "`Rendering preview for page ${pageNum}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\powerpoint-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\powerpoint-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} PowerPoint file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\powerpoint-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\powerpoint-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully extracted PDF for AI/LLM use.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully extracted ${completed} PDF(s) for AI/LLM use.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "alert-message",
+      "lit": "`Extracted ${completed} PDF(s), failed ${failed}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during extraction. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "loader",
+      "lit": "`Extracting ${file.name} for AI...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\prepare-pdf-for-ai-page.ts",
+      "kind": "loader",
+      "lit": "`Extracting ${file.name} for AI (${completed + 1}/${total})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\psd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\psd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\psd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} PSD files to a single PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\psd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\psd-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\pub-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully rasterized PDF at ${dpi} DPI.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully rasterized ${completed} PDF(s) at ${dpi} DPI.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Rasterized ${completed} PDF(s), failed ${failed}.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during rasterization. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Rasterizing ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rasterize-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Rasterizing ${file.name} (${completed + 1}/${total})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\remove-blank-pages-page.ts",
+      "kind": "alert-message",
+      "lit": "`Removed ${selectedPages.length} blank page(s) successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\remove-blank-pages-page.ts",
+      "kind": "loader",
+      "lit": "`Removing ${selectedPages.length} blank page(s)...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\remove-restrictions-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred: ${error instanceof Error ? error.message : 'The PDF might be corrupted or password-protected.'}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\repair-pdf.ts",
+      "kind": "alert-message",
+      "lit": "`Repaired ${successfulRepairs.length} file(s). Failed to repair: ${failedList}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\repair-pdf.ts",
+      "kind": "loader",
+      "lit": "`Repairing ${file.name} (${i + 1}/${state.files.length})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\reverse-pages-page.ts",
+      "kind": "loader",
+      "lit": "`Reversing ${file.name} (${j + 1}/${validFiles.length})...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rtf-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rtf-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} RTF file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rtf-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\rtf-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\sanitize-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during sanitization: ${msg}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\scanner-effect-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${i} of ${doc.numPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\split-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`PDF split into ${rangeGroups.length} files successfully!`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\split-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Rendering page previews: ${current}/${total}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\text-color-page.ts",
+      "kind": "loader",
+      "lit": "`Processing page ${i} of ${pdf.numPages}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\timestamp-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to timestamp PDF: ${message}\\n\\nPlease try a different TSA server or check your internet connection.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\txt-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Failed to convert text to PDF. ${e instanceof Error ? e.message : ''}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\vsd-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\word-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\word-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} Word document(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\word-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\word-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\word-to-pdf.ts",
+      "kind": "alert-message",
+      "lit": "`Could not generate a preview. The file may be corrupt or contain unsupported features. Error: ${e.message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wpd-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\wps-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xml-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${FILETYPE_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xml-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${file.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xml-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} files to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xml-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xml-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`File ${i + 1}/${state.files.length}: ${message}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Please select at least one ${TOOL_NAME} file.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${originalFile.name} to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`Successfully converted ${state.files.length} ${TOOL_NAME} file(s) to PDF.`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "alert-message",
+      "lit": "`An error occurred during conversion. Error: ${e instanceof Error ? e.message : String(e)}`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${originalFile.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\logic\\xps-to-pdf-page.ts",
+      "kind": "loader",
+      "lit": "`Converting ${i + 1}/${state.files.length}: ${file.name}...`"
+    },
+    {
+      "file": "E:\\cursor\\bentopdf-main\\src\\js\\ui.ts",
+      "kind": "loader",
+      "lit": "`Rendering page previews: ${current}/${total}`"
+    }
+  ]
+}
