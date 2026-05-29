@@ -1,6 +1,6 @@
 > **维鲁多魔盒 PDF（本仓库定制版）**  
 > 中文说明与构建指南：[README.zh-CN.md](README.zh-CN.md) · 上游致谢与合规：[UPSTREAM.md](UPSTREAM.md)  
-> 在线演示：https://pdf.mvp56.com · 上游：https://github.com/alam00000/bentopdf · 许可证：[AGPL-3.0](LICENSE)
+>  · 上游：https://github.com/alam00000/bentopdf · 许可证：[AGPL-3.0](LICENSE)
 
 <p align="center"><img src="public/images/favicon-no-bg.svg" width="80"></p>
 <h1 align="center">BentoPDF</h1>
