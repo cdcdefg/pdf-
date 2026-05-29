@@ -2,7 +2,6 @@
 > 中文说明与构建指南：[README.zh-CN.md](README.zh-CN.md) · 上游致谢与合规：[UPSTREAM.md](UPSTREAM.md)  
 >  · 上游：https://github.com/alam00000/bentopdf · 许可证：[AGPL-3.0](LICENSE)
 
-<p align="center"><img src="public/images/favicon-no-bg.svg" width="80"></p>
 <h1 align="center">BentoPDF</h1>
 <p align="center"><em>Upstream project — this repo is a derivative. See README.zh-CN.md.</em></p>
 <p align="center">
